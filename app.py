@@ -6,8 +6,8 @@ from google.genai import types
 # ---------------- PAGE CONFIG ----------------
 
 st.set_page_config(
-    page_title="MedPharmIQ | Medical AI",
-    page_icon="🧬",
+    page_title="MedPharmIQ | AI Medical Intelligence",
+    page_icon="🩺",
     layout="wide",
     initial_sidebar_state="collapsed"
 )
@@ -163,9 +163,11 @@ st.markdown("""
 <div class="hero">
     <h1>Your Medical Knowledge,<br>Powered by Intelligence.</h1>
     <p>
-        Explore medical science, understand clinical concepts,
-        and get intelligent explanations through your personal
-        Medical AI Assistant.
+        <p>
+    MedPharmIQ is an AI-powered medical intelligence platform
+    designed to help medical students and healthcare learners
+    explore diseases, understand medicines, interpret laboratory
+    investigations, and learn clinical concepts.
     </p>
 </div>
 """, unsafe_allow_html=True)
